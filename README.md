@@ -1,6 +1,6 @@
 # WWWorkout
 
-An exercise catalogue: pick a muscle, get every exercise that hits it. 87 exercises, each tagged with
+An exercise catalogue: pick a muscle, get every exercise that hits it. 93 exercises, each tagged with
 the muscle groups it works, its movement pattern and whether it is a compound or isolation lift —
 browsable by people and served as JSON for other apps.
 
