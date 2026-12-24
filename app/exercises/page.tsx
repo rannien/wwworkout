@@ -1,7 +1,15 @@
+import type { Metadata } from 'next';
 import { connection } from 'next/server';
 import ExerciseSearch from '@/app/components/ExerciseSearch';
 import Breadcrumb from '@/app/components/Breadcrumb';
 import { getAllExercises, getExerciseFilterOptions } from '@/lib/exerciseDb';
+import { pageMetadata } from '@/lib/pageMetadata';
+
+export const metadata: Metadata = pageMetadata({
+  title: 'Exercise database',
+  description: `Search and filter all ${getAllExercises().length} exercises by name, muscle group, category, mechanics or movement pattern, shown as cards or a table.`,
+  path: '/exercises',
+});
 
 export default async function ExercisesPage() {
   await connection();

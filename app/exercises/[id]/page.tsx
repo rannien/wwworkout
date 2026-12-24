@@ -1,4 +1,8 @@
+import type { Metadata } from 'next';
 import { getExerciseById, getAllExercises } from '@/lib/exerciseDb';
+import { exerciseDetailPath } from '@/lib/exerciseLinks';
+import { exerciseDescription } from '@/lib/exerciseSummary';
+import { pageMetadata } from '@/lib/pageMetadata';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Breadcrumb from '@/app/components/Breadcrumb';
@@ -6,6 +10,21 @@ import CategoryBadge from '@/app/components/CategoryBadge';
 import ExerciseCard from '@/app/components/ExerciseCard';
 import ExerciseVideoLink from '@/app/components/ExerciseVideoLink';
 import MuscleBadge from '@/app/components/MuscleBadge';
+
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const { id } = await params;
+  const exercise = getExerciseById(id);
+
+  if (!exercise) {
+    notFound();
+  }
+
+  return pageMetadata({
+    title: `${exercise.name} — muscles worked`,
+    description: exerciseDescription(exercise),
+    path: exerciseDetailPath(exercise.id),
+  });
+}
 
 export default async function ExerciseDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;

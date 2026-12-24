@@ -1,5 +1,7 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { exerciseDetailPath } from '@/lib/exerciseLinks';
+import { pageMetadata } from '@/lib/pageMetadata';
 import {
   filterByMovementPattern,
   getAllExercises,
@@ -10,6 +12,12 @@ import {
 import BodyMap from '@/app/components/BodyMap';
 import CategoryBadge from '@/app/components/CategoryBadge';
 import MuscleMatrix from '@/app/components/MuscleMatrix';
+
+export const metadata: Metadata = pageMetadata({
+  title: 'WWWorkout — exercises by the muscles they work',
+  description: `Pick a muscle, get every exercise that hits it: ${getAllExercises().length} exercises mapped by muscle group and movement pattern, from compound lifts to isolation moves.`,
+  path: '/',
+});
 
 export default function Home() {
   const exercises = getAllExercises();

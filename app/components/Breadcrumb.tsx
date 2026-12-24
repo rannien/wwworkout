@@ -1,13 +1,12 @@
 import Link from 'next/link';
-
-export interface BreadcrumbItem {
-  label: string;
-  href?: string;
-}
+import JsonLd from '@/app/components/JsonLd';
+import { siteUrl } from '@/lib/site';
+import { breadcrumbJsonLd, type BreadcrumbItem } from '@/lib/structuredData';
 
 export default function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
   return (
     <nav aria-label="Breadcrumb" className="mb-6 text-sm">
+      <JsonLd data={breadcrumbJsonLd(items, siteUrl)} />
       <ol className="glass inline-flex max-w-full flex-wrap items-center gap-x-2 gap-y-1 rounded-full px-4 py-2">
         {items.map((item, index) => {
           const isLast = index === items.length - 1;
