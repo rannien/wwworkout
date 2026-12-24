@@ -1057,6 +1057,78 @@
         "NULL",
         "NULL",
         ["lats", "upper back", "biceps"]
+      ],
+      [
+        "90",
+        "Box Jumps",
+        ["lower"],
+        "squat",
+        "compound",
+        "1798104624000",
+        "1798104624000",
+        "NULL",
+        "NULL",
+        ["quadriceps", "glutes", "calves"]
+      ],
+      [
+        "91",
+        "Broad Jumps",
+        ["lower"],
+        "bend",
+        "compound",
+        "1798104624000",
+        "1798104624000",
+        "NULL",
+        "NULL",
+        ["glutes", "hamstrings", "quadriceps", "calves"]
+      ],
+      [
+        "92",
+        "Trap Bar Deadlift",
+        ["lower"],
+        "bend",
+        "compound",
+        "1798104624000",
+        "1798104624000",
+        "NULL",
+        "NULL",
+        ["quadriceps", "glutes", "hamstrings", "lower back"]
+      ],
+      [
+        "93",
+        "Chest-Supported T-Bar Row",
+        ["upper"],
+        "pull",
+        "compound",
+        "1798104624000",
+        "1798104624000",
+        "NULL",
+        "NULL",
+        ["upper back", "lats", "rear delts", "biceps"]
+      ],
+      [
+        "94",
+        "Machine Lateral Raise",
+        ["upper"],
+        "push",
+        "isolation",
+        "1798104624000",
+        "1798104624000",
+        "NULL",
+        "NULL",
+        ["shoulders"]
+      ],
+      [
+        "95",
+        "Neutral-Grip Pull-Up",
+        ["upper"],
+        "pull",
+        "compound",
+        "1798104624000",
+        "1798104624000",
+        "NULL",
+        "NULL",
+        ["lats", "biceps", "upper back"]
       ]
     ]
   }
